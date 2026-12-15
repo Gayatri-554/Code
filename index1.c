@@ -7,11 +7,12 @@ int main() {
     printf("Enter three integers (a, b, c): ");
     scanf("%d %d %d", &a, &b, &c);
 
-    // 1. Basic Arithmetic Operations (using a and b)
+    
     printf("\n--- Arithmetic Operations (on a and b) ---\n");
     printf("Addition (a + b)       : %d\n", a + b);
     printf("Subtraction (a - b)    : %d\n", a - b);
     printf("Multiplication (a * b) : %d\n", a * b);
+     printf("Multiplication (a * b) : %d\n", a * b);
 
     if (b != 0) {
         printf("Integer Division (a / b) : %d\n", a / b);
